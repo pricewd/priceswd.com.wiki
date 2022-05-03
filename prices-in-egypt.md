@@ -1,3 +1,3 @@
 عالم الاسعار يقدم نخبة من اسعار الشاشات واسعار البوتاجازات واسعار الثلاجات واسعار مواتير المياه واسعار الهاند بلندر
 [اسعار الشاشات فى كارفور](https://www.priceswd.com/search/label/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B4%D8%A7%D8%B4%D8%A7%D8%AA)
-[عالم الاسعار](https://www.priceswd.com/search/label/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B4%D8%A7%D8%B4%D8%A7%D8%AA)
+[عالم الاسعار](https://www.priceswd.com/)
